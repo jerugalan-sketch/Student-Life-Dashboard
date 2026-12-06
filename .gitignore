@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.idea/
+expenses.csv
+sample_expenses.csv
+charts.png
+reports/
